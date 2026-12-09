@@ -1,0 +1,10 @@
+langchain
+langchain-groq
+langchain-core
+python-dotenv
+pydantic
+requests
+tenacity
+streamlit
+fastapi
+uvicorn
