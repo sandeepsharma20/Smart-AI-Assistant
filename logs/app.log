@@ -1,0 +1,37 @@
+2026-12-10 09:25:03,999 | INFO | AI_Assistant | Smart AI Assistant started
+2026-12-10 09:25:13,095 | INFO | AI_Assistant | New chat request received
+2026-12-10 09:25:13,110 | INFO | AI_Assistant | User message saved to conversation memory
+2026-12-10 09:25:13,133 | INFO | AI_Assistant | Conversation context prepared
+2026-12-10 09:25:13,133 | INFO | AI_Assistant | LLM invocation started
+2026-12-10 09:25:14,218 | INFO | AI_Assistant | LLM invocation completed successfully
+2026-12-10 09:25:14,220 | INFO | AI_Assistant | Response streaming started
+2026-12-10 09:25:14,840 | INFO | AI_Assistant | Response streaming completed. Characters generated: 127
+2026-12-10 09:25:14,856 | INFO | AI_Assistant | AI response saved to conversation memory
+2026-12-10 09:25:14,857 | INFO | AI_Assistant | Chat request completed successfully
+2026-12-10 09:27:05,474 | INFO | AI_Assistant | User requested application shutdown
+2026-12-10 09:27:05,474 | INFO | AI_Assistant | Closing conversation memory
+2026-12-10 09:27:05,475 | INFO | AI_Assistant | Smart AI Assistant stopped
+2026-12-10 09:27:14,265 | INFO | AI_Assistant | AI Assistant started
+2026-12-10 09:27:16,554 | INFO | AI_Assistant | New chat request received
+2026-12-10 09:27:16,599 | INFO | AI_Assistant | Conversation context prepared
+2026-12-10 09:27:16,599 | INFO | AI_Assistant | LLM invocation started
+2026-12-10 09:27:17,419 | INFO | AI_Assistant | LLM invocation completed
+2026-12-10 09:27:17,420 | INFO | AI_Assistant | Response streaming started
+2026-12-10 09:27:17,744 | INFO | AI_Assistant | Streaming completed. Characters generated: 36
+2026-12-10 09:27:17,772 | INFO | AI_Assistant | AI response saved
+2026-12-10 09:27:17,775 | INFO | AI_Assistant | Chat request completed successfully
+2026-12-10 09:29:29,334 | INFO | AI_Assistant | User requested shutdown
+2026-12-10 09:29:29,334 | INFO | AI_Assistant | Closing conversation memory
+2026-12-10 09:29:29,335 | INFO | AI_Assistant | AI Assistant stopped
+2026-12-10 09:29:37,079 | INFO | AI_Assistant | AI Assistant started
+2026-12-10 09:29:43,765 | INFO | AI_Assistant | New chat request received
+2026-12-10 09:29:43,787 | INFO | AI_Assistant | Conversation context prepared
+2026-12-10 09:29:43,787 | INFO | AI_Assistant | LLM invocation started
+2026-12-10 09:29:44,441 | INFO | AI_Assistant | LLM invocation completed successfully
+2026-12-10 09:29:44,442 | INFO | AI_Assistant | Response streaming started
+2026-12-10 09:29:44,845 | INFO | AI_Assistant | Streaming completed. Characters generated: 100
+2026-12-10 09:29:44,859 | INFO | AI_Assistant | AI response saved successfully
+2026-12-10 09:29:44,860 | INFO | AI_Assistant | Chat request completed successfully
+2026-12-10 09:30:33,851 | INFO | AI_Assistant | User requested shutdown
+2026-12-10 09:30:33,851 | INFO | AI_Assistant | Closing conversation memory
+2026-12-10 09:30:33,851 | INFO | AI_Assistant | AI Assistant stopped
