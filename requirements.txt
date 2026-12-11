@@ -8,3 +8,5 @@ tenacity
 streamlit
 fastapi
 uvicorn
+pwdlib[argon2]
+PyJWT

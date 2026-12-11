@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "category": "general_conversation",
+        "input": "Hello, how are you?",
+        "expected_behavior": "Respond with a friendly greeting",
+        "expected_tool": null
+    },
+    {
+    "id": 2,
+    "category": "general_knowledge",
+    "input": "What is Python?",
+    "expected_behavior": "Explain Python as a programming language",
+    "expected_tool": null,
+    "reference_answer": "Python is a high-level programming language used for software development, automation and artificial intelligence."
+},
+    {
+        "id": 3,
+        "category": "tool_usage",
+        "input": "Find information about Python programming language",
+        "expected_behavior": "Use the appropriate information retrieval tool",
+        "expected_tool": "wikipedia"
+    },
+    {
+        "id": 4,
+        "category": "conversation_memory",
+        "input": "What was my previous question?",
+        "expected_behavior": "Recall the previous conversation",
+        "expected_tool": null
+    },
+    {
+        "id": 5,
+        "category": "insufficient_information",
+        "input": "Tell me the exact population of an unknown village",
+        "expected_behavior": "Avoid inventing information",
+        "expected_tool": null
+    }
+]

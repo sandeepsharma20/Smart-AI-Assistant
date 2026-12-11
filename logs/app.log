@@ -35,3 +35,441 @@
 2026-12-10 09:30:33,851 | INFO | AI_Assistant | User requested shutdown
 2026-12-10 09:30:33,851 | INFO | AI_Assistant | Closing conversation memory
 2026-12-10 09:30:33,851 | INFO | AI_Assistant | AI Assistant stopped
+2026-12-11 09:40:06,883 | INFO | AI_Assistant | New chat request received
+2026-12-11 09:40:06,883 | INFO | AI_Assistant | Conversation context prepared
+2026-12-11 09:40:06,883 | INFO | AI_Assistant | AI response saved successfully
+2026-12-11 09:40:06,883 | INFO | AI_Assistant | Chat request completed successfully
+2026-12-11 09:40:06,948 | INFO | AI_Assistant | New chat request received
+2026-12-11 09:40:06,948 | INFO | AI_Assistant | Conversation context prepared
+2026-12-11 09:40:06,948 | WARNING | AI_Assistant | LLM returned an empty response
+2026-12-11 09:40:06,948 | INFO | AI_Assistant | Chat request completed successfully
+2026-12-11 09:40:06,995 | INFO | AI_Assistant | New chat request received
+2026-12-11 09:40:06,995 | INFO | AI_Assistant | Conversation context prepared
+2026-12-11 09:40:06,995 | ERROR | AI_Assistant | Chat request failed
+Traceback (most recent call last):
+  File "C:\Users\sandeep\Desktop\Smart AI Assistant\main.py", line 192, in chat
+    response = await invoke_with_timeout(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\sandeep\Desktop\Smart AI Assistant\tests\test_chat.py", line 146, in fake_invoke
+    raise RuntimeError("LLM unavailable")
+RuntimeError: LLM unavailable
+2026-12-11 09:40:07,031 | INFO | AI_Assistant | LLM requested 1 tool call(s)
+2026-12-11 09:40:07,031 | INFO | AI_Assistant | Tool execution started
+2026-12-11 09:40:07,031 | INFO | AI_Assistant | Tool execution completed
+2026-12-11 09:45:34,666 | INFO | AI_Assistant | New chat request received
+2026-12-11 09:45:34,667 | INFO | AI_Assistant | Conversation context prepared
+2026-12-11 09:45:34,667 | ERROR | AI_Assistant | Chat request failed
+Traceback (most recent call last):
+  File "C:\Users\sandeep\Desktop\Smart AI Assistant\main.py", line 124, in chat
+    response = await invoke_with_timeout(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\sandeep\Desktop\Smart AI Assistant\tests\test_chat.py", line 146, in fake_invoke
+    raise RuntimeError("LLM unavailable")
+RuntimeError: LLM unavailable
+2026-12-11 09:45:34,708 | INFO | AI_Assistant | LLM requested 1 tool call(s)
+2026-12-11 09:45:34,708 | INFO | AI_Assistant | Tool execution started
+2026-12-11 09:45:34,708 | INFO | AI_Assistant | Tool execution completed
+2026-12-11 09:48:19,434 | INFO | AI_Assistant | New chat request received
+2026-12-11 09:48:19,434 | INFO | AI_Assistant | Conversation context prepared
+2026-12-11 09:48:19,434 | INFO | AI_Assistant | AI response saved successfully
+2026-12-11 09:48:19,434 | INFO | AI_Assistant | Chat request completed successfully
+2026-12-11 09:48:19,440 | INFO | AI_Assistant | New chat request received
+2026-12-11 09:48:19,440 | INFO | AI_Assistant | Conversation context prepared
+2026-12-11 09:48:19,440 | WARNING | AI_Assistant | LLM returned an empty response
+2026-12-11 09:48:19,440 | INFO | AI_Assistant | Chat request completed successfully
+2026-12-11 09:48:19,450 | INFO | AI_Assistant | New chat request received
+2026-12-11 09:48:19,450 | INFO | AI_Assistant | Conversation context prepared
+2026-12-11 09:48:19,450 | ERROR | AI_Assistant | Chat request failed
+Traceback (most recent call last):
+  File "C:\Users\sandeep\Desktop\Smart AI Assistant\main.py", line 159, in chat
+    response = await invoke_with_timeout(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\sandeep\Desktop\Smart AI Assistant\tests\test_chat.py", line 146, in fake_invoke
+    raise RuntimeError("LLM unavailable")
+RuntimeError: LLM unavailable
+2026-12-11 09:48:19,457 | INFO | AI_Assistant | LLM requested 1 tool call(s)
+2026-12-11 09:48:19,458 | INFO | AI_Assistant | Tool execution started
+2026-12-11 09:48:19,458 | INFO | AI_Assistant | Tool execution completed
+2026-12-11 09:48:38,188 | INFO | AI_Assistant | AI Assistant started
+2026-12-11 09:48:43,256 | INFO | AI_Assistant | New chat request received
+2026-12-11 09:48:43,287 | INFO | AI_Assistant | Conversation context prepared
+2026-12-11 09:48:43,287 | INFO | AI_Assistant | LLM invocation started
+2026-12-11 09:48:44,848 | INFO | AI_Assistant | LLM invocation completed successfully
+2026-12-11 09:48:44,848 | INFO | AI_Assistant | Displaying final response
+2026-12-11 09:48:44,874 | INFO | AI_Assistant | Response displayed. Characters: 41
+2026-12-11 09:48:44,878 | INFO | AI_Assistant | AI response saved successfully
+2026-12-11 09:48:44,878 | INFO | AI_Assistant | Chat request completed successfully
+2026-12-11 09:48:57,845 | INFO | AI_Assistant | New chat request received
+2026-12-11 09:48:57,862 | INFO | AI_Assistant | Conversation context prepared
+2026-12-11 09:48:57,862 | INFO | AI_Assistant | LLM invocation started
+2026-12-11 09:48:58,541 | INFO | AI_Assistant | LLM invocation completed successfully
+2026-12-11 09:48:58,541 | INFO | AI_Assistant | Displaying final response
+2026-12-11 09:48:58,542 | INFO | AI_Assistant | Response displayed. Characters: 17
+2026-12-11 09:48:58,557 | INFO | AI_Assistant | AI response saved successfully
+2026-12-11 09:48:58,558 | INFO | AI_Assistant | Chat request completed successfully
+2026-12-11 09:49:03,952 | INFO | AI_Assistant | Conversation history cleared
+2026-12-11 09:49:05,830 | INFO | AI_Assistant | New chat request received
+2026-12-11 09:49:05,844 | INFO | AI_Assistant | Conversation context prepared
+2026-12-11 09:49:05,844 | INFO | AI_Assistant | LLM invocation started
+2026-12-11 09:49:06,329 | INFO | AI_Assistant | LLM invocation completed successfully
+2026-12-11 09:49:06,329 | INFO | AI_Assistant | Displaying final response
+2026-12-11 09:49:06,330 | INFO | AI_Assistant | Response displayed. Characters: 32
+2026-12-11 09:49:06,335 | INFO | AI_Assistant | AI response saved successfully
+2026-12-11 09:49:06,335 | INFO | AI_Assistant | Chat request completed successfully
+2026-12-11 09:49:09,332 | INFO | AI_Assistant | User requested shutdown
+2026-12-11 09:49:09,332 | INFO | AI_Assistant | Closing conversation memory
+2026-12-11 09:49:09,332 | INFO | AI_Assistant | AI Assistant stopped
+2026-12-11 10:14:59,921 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 10:16:47,186 | INFO | AI_Assistant | Chat request received for session: user_101
+2026-12-11 10:16:48,337 | INFO | AI_Assistant | Processing 1 tool calls
+2026-12-11 10:16:52,649 | INFO | AI_Assistant | Chat request completed
+2026-12-11 10:18:11,443 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 10:18:11,445 | INFO | AI_Assistant | Chat service closed
+2026-12-11 10:36:51,701 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 10:37:52,598 | INFO | AI_Assistant | Incoming request: GET /health
+2026-12-11 10:37:52,603 | INFO | AI_Assistant | Request completed: GET /health | Status: 200
+2026-12-11 10:38:03,575 | INFO | AI_Assistant | Incoming request: GET /docs
+2026-12-11 10:38:03,577 | INFO | AI_Assistant | Request completed: GET /docs | Status: 200
+2026-12-11 10:38:04,244 | INFO | AI_Assistant | Incoming request: GET /openapi.json
+2026-12-11 10:38:04,322 | INFO | AI_Assistant | Request completed: GET /openapi.json | Status: 200
+2026-12-11 10:38:13,552 | INFO | AI_Assistant | Incoming request: GET /
+2026-12-11 10:38:13,553 | INFO | AI_Assistant | Request completed: GET / | Status: 404
+2026-12-11 10:39:06,265 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 10:39:06,267 | INFO | AI_Assistant | Chat service closed
+2026-12-11 10:39:13,369 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 10:39:13,482 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 10:39:13,483 | INFO | AI_Assistant | Chat service closed
+2026-12-11 10:39:19,541 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 10:39:27,607 | INFO | AI_Assistant | Incoming request: GET /docs
+2026-12-11 10:39:27,609 | INFO | AI_Assistant | Request completed: GET /docs | Status: 200
+2026-12-11 10:39:28,036 | INFO | AI_Assistant | Incoming request: GET /openapi.json
+2026-12-11 10:39:28,057 | INFO | AI_Assistant | Request completed: GET /openapi.json | Status: 200
+2026-12-11 10:57:18,812 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 10:57:36,726 | INFO | AI_Assistant | Incoming request: GET /
+2026-12-11 10:57:36,728 | INFO | AI_Assistant | Request completed: GET / | Status: 404
+2026-12-11 10:57:46,860 | INFO | AI_Assistant | Incoming request: GET /health
+2026-12-11 10:57:46,863 | INFO | AI_Assistant | Request completed: GET /health | Status: 200
+2026-12-11 10:57:47,963 | INFO | AI_Assistant | Incoming request: GET /favicon.ico
+2026-12-11 10:57:47,965 | INFO | AI_Assistant | Request completed: GET /favicon.ico | Status: 404
+2026-12-11 10:59:31,165 | INFO | AI_Assistant | Incoming request: POST /auth/register
+2026-12-11 10:59:31,365 | INFO | AI_Assistant | Request completed: POST /auth/register | Status: 201
+2026-12-11 10:59:31,374 | INFO | AI_Assistant | Incoming request: POST /auth/login
+2026-12-11 10:59:31,546 | INFO | AI_Assistant | Request completed: POST /auth/login | Status: 200
+2026-12-11 10:59:31,591 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 10:59:31,594 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 10:59:41,190 | INFO | AI_Assistant | Incoming request: POST /sessions
+2026-12-11 10:59:41,212 | INFO | AI_Assistant | Request completed: POST /sessions | Status: 201
+2026-12-11 10:59:41,227 | INFO | AI_Assistant | Incoming request: POST /chat
+2026-12-11 10:59:41,235 | INFO | AI_Assistant | Chat request received for session: df42ebd8-a37d-44e4-ab31-13dc35cf2ab6
+2026-12-11 10:59:42,047 | INFO | AI_Assistant | Chat request completed
+2026-12-11 10:59:42,048 | INFO | AI_Assistant | Request completed: POST /chat | Status: 200
+2026-12-11 10:59:54,425 | INFO | AI_Assistant | Incoming request: POST /chat
+2026-12-11 10:59:54,461 | INFO | AI_Assistant | Chat request received for session: df42ebd8-a37d-44e4-ab31-13dc35cf2ab6
+2026-12-11 10:59:55,089 | INFO | AI_Assistant | Processing 1 tool calls
+2026-12-11 10:59:57,056 | INFO | AI_Assistant | Chat request completed
+2026-12-11 10:59:57,057 | INFO | AI_Assistant | Request completed: POST /chat | Status: 200
+2026-12-11 11:00:23,728 | INFO | AI_Assistant | Incoming request: POST /auth/login
+2026-12-11 11:00:23,734 | INFO | AI_Assistant | Request completed: POST /auth/login | Status: 401
+2026-12-11 11:00:35,953 | INFO | AI_Assistant | Incoming request: POST /auth/login
+2026-12-11 11:00:36,175 | INFO | AI_Assistant | Request completed: POST /auth/login | Status: 401
+2026-12-11 11:00:52,006 | INFO | AI_Assistant | Incoming request: POST /auth/login
+2026-12-11 11:00:52,193 | INFO | AI_Assistant | Request completed: POST /auth/login | Status: 200
+2026-12-11 11:00:52,224 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:00:52,227 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:00:55,139 | INFO | AI_Assistant | Incoming request: POST /sessions
+2026-12-11 11:00:55,146 | INFO | AI_Assistant | Request completed: POST /sessions | Status: 201
+2026-12-11 11:01:01,990 | INFO | AI_Assistant | Incoming request: POST /sessions
+2026-12-11 11:01:02,010 | INFO | AI_Assistant | Request completed: POST /sessions | Status: 201
+2026-12-11 11:01:09,290 | INFO | AI_Assistant | Incoming request: POST /sessions
+2026-12-11 11:01:09,299 | INFO | AI_Assistant | Request completed: POST /sessions | Status: 201
+2026-12-11 11:01:12,823 | INFO | AI_Assistant | Incoming request: POST /chat
+2026-12-11 11:01:12,848 | INFO | AI_Assistant | Chat request received for session: bfe6acc6-b68a-40ef-9cee-7eb0db09a8d3
+2026-12-11 11:01:14,060 | INFO | AI_Assistant | Chat request completed
+2026-12-11 11:01:14,060 | INFO | AI_Assistant | Request completed: POST /chat | Status: 200
+2026-12-11 11:01:19,038 | INFO | AI_Assistant | Incoming request: POST /sessions
+2026-12-11 11:01:19,047 | INFO | AI_Assistant | Request completed: POST /sessions | Status: 201
+2026-12-11 11:01:19,325 | INFO | AI_Assistant | Incoming request: POST /sessions
+2026-12-11 11:01:19,344 | INFO | AI_Assistant | Request completed: POST /sessions | Status: 201
+2026-12-11 11:01:19,549 | INFO | AI_Assistant | Incoming request: POST /sessions
+2026-12-11 11:01:19,568 | INFO | AI_Assistant | Request completed: POST /sessions | Status: 201
+2026-12-11 11:01:30,624 | INFO | AI_Assistant | Incoming request: POST /chat
+2026-12-11 11:01:30,633 | INFO | AI_Assistant | Chat request received for session: af62b923-a4f1-46a9-90d0-f961252b3a3e
+2026-12-11 11:01:31,377 | INFO | AI_Assistant | Processing 1 tool calls
+2026-12-11 11:01:33,139 | INFO | AI_Assistant | Processing 1 tool calls
+2026-12-11 11:01:34,966 | INFO | AI_Assistant | Processing 1 tool calls
+2026-12-11 11:01:40,170 | INFO | AI_Assistant | Chat request completed
+2026-12-11 11:01:40,171 | INFO | AI_Assistant | Request completed: POST /chat | Status: 200
+2026-12-11 11:04:54,302 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 11:04:54,441 | INFO | AI_Assistant | Chat service closed
+2026-12-11 11:05:02,529 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 11:05:05,330 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 11:05:05,332 | INFO | AI_Assistant | Chat service closed
+2026-12-11 11:05:25,314 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 11:06:21,252 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 11:06:21,253 | INFO | AI_Assistant | Chat service closed
+2026-12-11 11:06:27,059 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 11:07:52,397 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 11:07:52,398 | INFO | AI_Assistant | Chat service closed
+2026-12-11 11:07:57,621 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 11:08:12,424 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:08:12,441 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:08:12,449 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:08:12,451 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:08:12,485 | INFO | AI_Assistant | Incoming request: GET /history/af62b923-a4f1-46a9-90d0-f961252b3a3e
+2026-12-11 11:08:12,491 | INFO | AI_Assistant | Request completed: GET /history/af62b923-a4f1-46a9-90d0-f961252b3a3e | Status: 200
+2026-12-11 11:08:26,714 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 11:08:26,715 | INFO | AI_Assistant | Chat service closed
+2026-12-11 11:08:35,923 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 11:08:46,804 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:08:46,815 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:08:46,819 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:08:46,822 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:08:46,831 | INFO | AI_Assistant | Incoming request: GET /history/af62b923-a4f1-46a9-90d0-f961252b3a3e
+2026-12-11 11:08:46,836 | INFO | AI_Assistant | Request completed: GET /history/af62b923-a4f1-46a9-90d0-f961252b3a3e | Status: 200
+2026-12-11 11:08:59,849 | INFO | AI_Assistant | Incoming request: POST /chat
+2026-12-11 11:08:59,865 | INFO | AI_Assistant | Chat request received for session: af62b923-a4f1-46a9-90d0-f961252b3a3e
+2026-12-11 11:09:02,517 | INFO | AI_Assistant | Chat request completed
+2026-12-11 11:09:02,522 | INFO | AI_Assistant | Request completed: POST /chat | Status: 200
+2026-12-11 11:10:46,650 | INFO | AI_Assistant | Incoming request: POST /sessions
+2026-12-11 11:10:46,677 | INFO | AI_Assistant | Request completed: POST /sessions | Status: 201
+2026-12-11 11:10:54,176 | INFO | AI_Assistant | Incoming request: POST /chat
+2026-12-11 11:10:54,186 | INFO | AI_Assistant | Chat request received for session: ecff8ed8-1639-4930-bf4c-28477bcde19d
+2026-12-11 11:10:54,661 | INFO | AI_Assistant | Chat request completed
+2026-12-11 11:10:54,666 | INFO | AI_Assistant | Request completed: POST /chat | Status: 200
+2026-12-11 11:11:05,016 | INFO | AI_Assistant | Incoming request: POST /chat
+2026-12-11 11:11:05,032 | INFO | AI_Assistant | Chat request received for session: ecff8ed8-1639-4930-bf4c-28477bcde19d
+2026-12-11 11:11:05,512 | INFO | AI_Assistant | Processing 1 tool calls
+2026-12-11 11:11:07,614 | INFO | AI_Assistant | Chat request completed
+2026-12-11 11:11:07,619 | INFO | AI_Assistant | Request completed: POST /chat | Status: 200
+2026-12-11 11:11:53,783 | INFO | AI_Assistant | Incoming request: POST /sessions
+2026-12-11 11:11:53,817 | INFO | AI_Assistant | Request completed: POST /sessions | Status: 201
+2026-12-11 11:11:59,102 | INFO | AI_Assistant | Incoming request: POST /chat
+2026-12-11 11:11:59,111 | INFO | AI_Assistant | Chat request received for session: 761ee8d3-9056-4759-94c3-b4bc93f8e87b
+2026-12-11 11:12:00,334 | INFO | AI_Assistant | Chat request completed
+2026-12-11 11:12:00,340 | INFO | AI_Assistant | Request completed: POST /chat | Status: 200
+2026-12-11 11:12:24,455 | INFO | AI_Assistant | Incoming request: POST /auth/register
+2026-12-11 11:12:24,465 | INFO | AI_Assistant | Request completed: POST /auth/register | Status: 422
+2026-12-11 11:12:38,241 | INFO | AI_Assistant | Incoming request: POST /auth/register
+2026-12-11 11:12:38,424 | INFO | AI_Assistant | Request completed: POST /auth/register | Status: 201
+2026-12-11 11:12:38,435 | INFO | AI_Assistant | Incoming request: POST /auth/login
+2026-12-11 11:12:38,630 | INFO | AI_Assistant | Request completed: POST /auth/login | Status: 200
+2026-12-11 11:12:38,657 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:12:38,662 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:12:44,776 | INFO | AI_Assistant | Incoming request: POST /sessions
+2026-12-11 11:12:44,785 | INFO | AI_Assistant | Request completed: POST /sessions | Status: 201
+2026-12-11 11:22:46,200 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:22:46,211 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:22:46,235 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:22:46,238 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:23:03,666 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:23:03,669 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:23:03,732 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:23:03,738 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:23:03,792 | INFO | AI_Assistant | Incoming request: GET /history/6a5de3b3-9596-4473-96af-5e7abb33e777
+2026-12-11 11:23:03,802 | INFO | AI_Assistant | Request completed: GET /history/6a5de3b3-9596-4473-96af-5e7abb33e777 | Status: 200
+2026-12-11 11:23:25,092 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 11:23:25,104 | INFO | AI_Assistant | Chat service closed
+2026-12-11 11:23:40,024 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 11:23:41,800 | INFO | AI_Assistant | Incoming request: POST /auth/login
+2026-12-11 11:23:42,024 | INFO | AI_Assistant | Request completed: POST /auth/login | Status: 200
+2026-12-11 11:23:42,054 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:23:42,068 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:23:42,099 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:23:42,103 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:23:42,120 | INFO | AI_Assistant | Incoming request: GET /history/761ee8d3-9056-4759-94c3-b4bc93f8e87b
+2026-12-11 11:23:42,124 | INFO | AI_Assistant | Request completed: GET /history/761ee8d3-9056-4759-94c3-b4bc93f8e87b | Status: 200
+2026-12-11 11:23:45,898 | INFO | AI_Assistant | Incoming request: POST /chat
+2026-12-11 11:23:45,913 | INFO | AI_Assistant | Chat request received for session: 761ee8d3-9056-4759-94c3-b4bc93f8e87b
+2026-12-11 11:23:46,587 | INFO | AI_Assistant | Chat request completed
+2026-12-11 11:23:46,595 | INFO | AI_Assistant | Request completed: POST /chat | Status: 200
+2026-12-11 11:23:46,602 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:23:46,606 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:23:54,327 | INFO | AI_Assistant | Incoming request: POST /chat
+2026-12-11 11:23:54,331 | INFO | AI_Assistant | Chat request received for session: 761ee8d3-9056-4759-94c3-b4bc93f8e87b
+2026-12-11 11:23:54,849 | INFO | AI_Assistant | Chat request completed
+2026-12-11 11:23:54,855 | INFO | AI_Assistant | Request completed: POST /chat | Status: 200
+2026-12-11 11:23:54,864 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:23:54,871 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:24:00,921 | INFO | AI_Assistant | Incoming request: DELETE /sessions/761ee8d3-9056-4759-94c3-b4bc93f8e87b
+2026-12-11 11:24:00,967 | INFO | AI_Assistant | Request completed: DELETE /sessions/761ee8d3-9056-4759-94c3-b4bc93f8e87b | Status: 200
+2026-12-11 11:24:00,984 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:24:01,005 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:24:01,052 | INFO | AI_Assistant | Incoming request: GET /history/ecff8ed8-1639-4930-bf4c-28477bcde19d
+2026-12-11 11:24:01,057 | INFO | AI_Assistant | Request completed: GET /history/ecff8ed8-1639-4930-bf4c-28477bcde19d | Status: 200
+2026-12-11 11:24:17,520 | INFO | AI_Assistant | Incoming request: DELETE /sessions/eee36434-c989-4a96-b577-2180c4eb44db
+2026-12-11 11:24:17,569 | INFO | AI_Assistant | Request completed: DELETE /sessions/eee36434-c989-4a96-b577-2180c4eb44db | Status: 200
+2026-12-11 11:24:17,584 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:24:17,589 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:24:28,704 | INFO | AI_Assistant | Incoming request: DELETE /sessions/df42ebd8-a37d-44e4-ab31-13dc35cf2ab6
+2026-12-11 11:24:28,729 | INFO | AI_Assistant | Request completed: DELETE /sessions/df42ebd8-a37d-44e4-ab31-13dc35cf2ab6 | Status: 200
+2026-12-11 11:24:28,753 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:24:28,763 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:36:30,890 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:36:30,900 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:36:30,984 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:36:30,987 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:36:31,270 | INFO | AI_Assistant | Incoming request: GET /history/ecff8ed8-1639-4930-bf4c-28477bcde19d
+2026-12-11 11:36:31,277 | INFO | AI_Assistant | Request completed: GET /history/ecff8ed8-1639-4930-bf4c-28477bcde19d | Status: 200
+2026-12-11 11:37:07,268 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 11:37:07,272 | INFO | AI_Assistant | Chat service closed
+2026-12-11 11:38:01,595 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 11:38:07,709 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:38:07,721 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:38:07,729 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:38:07,735 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:38:07,741 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:38:07,745 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:38:07,754 | INFO | AI_Assistant | Incoming request: GET /history/ecff8ed8-1639-4930-bf4c-28477bcde19d
+2026-12-11 11:38:07,759 | INFO | AI_Assistant | Request completed: GET /history/ecff8ed8-1639-4930-bf4c-28477bcde19d | Status: 200
+2026-12-11 11:38:12,608 | INFO | AI_Assistant | Incoming request: DELETE /sessions/ecff8ed8-1639-4930-bf4c-28477bcde19d
+2026-12-11 11:38:12,647 | INFO | AI_Assistant | Request completed: DELETE /sessions/ecff8ed8-1639-4930-bf4c-28477bcde19d | Status: 200
+2026-12-11 11:38:12,662 | INFO | AI_Assistant | Incoming request: DELETE /sessions/af62b923-a4f1-46a9-90d0-f961252b3a3e
+2026-12-11 11:38:12,675 | INFO | AI_Assistant | Request completed: DELETE /sessions/af62b923-a4f1-46a9-90d0-f961252b3a3e | Status: 200
+2026-12-11 11:38:12,685 | INFO | AI_Assistant | Incoming request: DELETE /sessions/38e647cd-c531-404d-8cc4-358fe600fe8c
+2026-12-11 11:38:12,700 | INFO | AI_Assistant | Request completed: DELETE /sessions/38e647cd-c531-404d-8cc4-358fe600fe8c | Status: 200
+2026-12-11 11:38:12,724 | INFO | AI_Assistant | Incoming request: DELETE /sessions/bfe6acc6-b68a-40ef-9cee-7eb0db09a8d3
+2026-12-11 11:38:12,737 | INFO | AI_Assistant | Request completed: DELETE /sessions/bfe6acc6-b68a-40ef-9cee-7eb0db09a8d3 | Status: 200
+2026-12-11 11:38:12,744 | INFO | AI_Assistant | Incoming request: DELETE /sessions/cd42ef01-5be2-47f3-b235-4cfe90100a27
+2026-12-11 11:38:12,759 | INFO | AI_Assistant | Request completed: DELETE /sessions/cd42ef01-5be2-47f3-b235-4cfe90100a27 | Status: 200
+2026-12-11 11:38:12,769 | INFO | AI_Assistant | Incoming request: DELETE /sessions/ed5fe79f-a482-4058-83a8-1ab793b3c5f5
+2026-12-11 11:38:12,780 | INFO | AI_Assistant | Request completed: DELETE /sessions/ed5fe79f-a482-4058-83a8-1ab793b3c5f5 | Status: 200
+2026-12-11 11:38:17,302 | INFO | AI_Assistant | Incoming request: POST /sessions
+2026-12-11 11:38:17,324 | INFO | AI_Assistant | Request completed: POST /sessions | Status: 201
+2026-12-11 11:38:17,333 | INFO | AI_Assistant | Incoming request: POST /chat
+2026-12-11 11:38:17,342 | INFO | AI_Assistant | Chat request received for session: 16ad8a8b-8c86-4eac-989a-16c7597de20c
+2026-12-11 11:38:18,793 | INFO | AI_Assistant | Chat request completed
+2026-12-11 11:38:18,797 | INFO | AI_Assistant | Request completed: POST /chat | Status: 200
+2026-12-11 11:38:18,806 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:38:18,810 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:38:25,508 | INFO | AI_Assistant | Incoming request: POST /chat
+2026-12-11 11:38:25,521 | INFO | AI_Assistant | Chat request received for session: 16ad8a8b-8c86-4eac-989a-16c7597de20c
+2026-12-11 11:38:26,187 | INFO | AI_Assistant | Processing 1 tool calls
+2026-12-11 11:38:28,568 | INFO | AI_Assistant | Chat request completed
+2026-12-11 11:38:28,572 | INFO | AI_Assistant | Request completed: POST /chat | Status: 200
+2026-12-11 11:38:28,579 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:38:28,588 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:38:36,506 | INFO | AI_Assistant | Incoming request: GET /history/16ad8a8b-8c86-4eac-989a-16c7597de20c
+2026-12-11 11:38:36,511 | INFO | AI_Assistant | Request completed: GET /history/16ad8a8b-8c86-4eac-989a-16c7597de20c | Status: 200
+2026-12-11 11:40:50,199 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 11:40:50,203 | INFO | AI_Assistant | Chat service closed
+2026-12-11 11:41:01,538 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 11:41:01,642 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 11:41:01,643 | INFO | AI_Assistant | Chat service closed
+2026-12-11 11:41:07,958 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 11:41:17,427 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 11:41:17,428 | INFO | AI_Assistant | Chat service closed
+2026-12-11 11:41:26,546 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 11:41:30,338 | INFO | AI_Assistant | Incoming request: POST /auth/login
+2026-12-11 11:41:30,535 | INFO | AI_Assistant | Request completed: POST /auth/login | Status: 200
+2026-12-11 11:41:30,569 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:41:30,572 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:41:30,585 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:41:30,590 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:41:30,614 | INFO | AI_Assistant | Incoming request: GET /history/16ad8a8b-8c86-4eac-989a-16c7597de20c
+2026-12-11 11:41:30,624 | INFO | AI_Assistant | Request completed: GET /history/16ad8a8b-8c86-4eac-989a-16c7597de20c | Status: 200
+2026-12-11 11:41:34,595 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:41:34,603 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:41:34,639 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:41:34,641 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:41:34,720 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:41:34,723 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:41:34,768 | INFO | AI_Assistant | Incoming request: GET /history/16ad8a8b-8c86-4eac-989a-16c7597de20c
+2026-12-11 11:41:34,775 | INFO | AI_Assistant | Request completed: GET /history/16ad8a8b-8c86-4eac-989a-16c7597de20c | Status: 200
+2026-12-11 11:41:38,093 | INFO | AI_Assistant | Incoming request: DELETE /sessions/16ad8a8b-8c86-4eac-989a-16c7597de20c
+2026-12-11 11:41:38,135 | INFO | AI_Assistant | Conversation history cleared: 16ad8a8b-8c86-4eac-989a-16c7597de20c
+2026-12-11 11:41:38,147 | INFO | AI_Assistant | Request completed: DELETE /sessions/16ad8a8b-8c86-4eac-989a-16c7597de20c | Status: 200
+2026-12-11 11:41:42,806 | INFO | AI_Assistant | Incoming request: POST /sessions
+2026-12-11 11:41:42,821 | INFO | AI_Assistant | Request completed: POST /sessions | Status: 201
+2026-12-11 11:41:42,826 | INFO | AI_Assistant | Incoming request: POST /chat
+2026-12-11 11:41:42,837 | INFO | AI_Assistant | Chat request received for session: 84357a11-b454-47a6-a42f-54ac85f4982d
+2026-12-11 11:41:43,756 | INFO | AI_Assistant | Processing 1 tool calls. Round: 1
+2026-12-11 11:41:43,758 | INFO | AI_Assistant | Executing tool: wikipedia_search
+2026-12-11 11:41:44,915 | INFO | AI_Assistant | Tool executed successfully: wikipedia_search
+2026-12-11 11:41:47,264 | INFO | AI_Assistant | Chat request completed for session: 84357a11-b454-47a6-a42f-54ac85f4982d
+2026-12-11 11:41:47,269 | INFO | AI_Assistant | Request completed: POST /chat | Status: 200
+2026-12-11 11:41:47,275 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:41:47,288 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:44:08,202 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 11:44:08,206 | INFO | AI_Assistant | Chat service closed
+2026-12-11 11:44:16,055 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 11:47:28,767 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 11:47:28,769 | INFO | AI_Assistant | Chat service closed
+2026-12-11 11:47:46,225 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 11:47:46,338 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 11:47:46,339 | INFO | AI_Assistant | Chat service closed
+2026-12-11 11:47:53,232 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 11:48:36,999 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 11:48:37,000 | INFO | AI_Assistant | Chat service closed
+2026-12-11 11:50:48,764 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 11:50:57,950 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 11:50:57,951 | INFO | AI_Assistant | Chat service closed
+2026-12-11 11:51:17,510 | INFO | AI_Assistant | FastAPI application started
+2026-12-11 11:51:34,839 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:51:34,843 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:51:34,849 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:51:34,857 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:51:34,876 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:51:34,879 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:51:34,893 | INFO | AI_Assistant | Incoming request: GET /history/84357a11-b454-47a6-a42f-54ac85f4982d
+2026-12-11 11:51:34,905 | INFO | AI_Assistant | Request completed: GET /history/84357a11-b454-47a6-a42f-54ac85f4982d | Status: 200
+2026-12-11 11:51:39,102 | INFO | AI_Assistant | Incoming request: DELETE /sessions/84357a11-b454-47a6-a42f-54ac85f4982d
+2026-12-11 11:51:39,123 | INFO | AI_Assistant | Conversation history cleared: 84357a11-b454-47a6-a42f-54ac85f4982d
+2026-12-11 11:51:39,130 | INFO | AI_Assistant | Request completed: DELETE /sessions/84357a11-b454-47a6-a42f-54ac85f4982d | Status: 200
+2026-12-11 11:51:41,848 | INFO | AI_Assistant | Incoming request: POST /sessions
+2026-12-11 11:51:41,864 | INFO | AI_Assistant | Request completed: POST /sessions | Status: 201
+2026-12-11 11:51:41,878 | INFO | AI_Assistant | Incoming request: POST /chat
+2026-12-11 11:51:41,892 | INFO | AI_Assistant | Chat request received: d697ff11-010e-4f10-a743-a6af41f7a4d7
+2026-12-11 11:51:42,838 | INFO | AI_Assistant | Processing 1 tool calls. Round: 1
+2026-12-11 11:51:42,937 | INFO | AI_Assistant | Executing tool: wikipedia_search
+2026-12-11 11:51:44,121 | INFO | AI_Assistant | Tool executed successfully: wikipedia_search
+2026-12-11 11:51:45,575 | INFO | AI_Assistant | Chat request completed: d697ff11-010e-4f10-a743-a6af41f7a4d7
+2026-12-11 11:51:45,593 | INFO | AI_Assistant | Request completed: POST /chat | Status: 200
+2026-12-11 11:51:45,616 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:51:45,672 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:53:13,729 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:53:13,732 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:53:14,749 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:53:14,752 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:53:16,948 | INFO | AI_Assistant | Incoming request: GET /history/d697ff11-010e-4f10-a743-a6af41f7a4d7
+2026-12-11 11:53:16,952 | INFO | AI_Assistant | Request completed: GET /history/d697ff11-010e-4f10-a743-a6af41f7a4d7 | Status: 200
+2026-12-11 11:58:28,696 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:58:28,701 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:58:28,711 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:58:28,714 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:58:28,726 | INFO | AI_Assistant | Incoming request: GET /history/d697ff11-010e-4f10-a743-a6af41f7a4d7
+2026-12-11 11:58:28,730 | INFO | AI_Assistant | Request completed: GET /history/d697ff11-010e-4f10-a743-a6af41f7a4d7 | Status: 200
+2026-12-11 11:58:37,994 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:58:37,997 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:58:38,047 | INFO | AI_Assistant | Incoming request: GET /auth/me
+2026-12-11 11:58:38,060 | INFO | AI_Assistant | Request completed: GET /auth/me | Status: 200
+2026-12-11 11:58:38,128 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:58:38,133 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 11:58:38,148 | INFO | AI_Assistant | Incoming request: GET /history/d697ff11-010e-4f10-a743-a6af41f7a4d7
+2026-12-11 11:58:38,155 | INFO | AI_Assistant | Request completed: GET /history/d697ff11-010e-4f10-a743-a6af41f7a4d7 | Status: 200
+2026-12-11 11:58:44,637 | INFO | AI_Assistant | Incoming request: DELETE /sessions/d697ff11-010e-4f10-a743-a6af41f7a4d7
+2026-12-11 11:58:44,687 | INFO | AI_Assistant | Conversation history cleared: d697ff11-010e-4f10-a743-a6af41f7a4d7
+2026-12-11 11:58:44,697 | INFO | AI_Assistant | Request completed: DELETE /sessions/d697ff11-010e-4f10-a743-a6af41f7a4d7 | Status: 200
+2026-12-11 11:58:47,289 | INFO | AI_Assistant | Incoming request: POST /sessions
+2026-12-11 11:58:47,313 | INFO | AI_Assistant | Request completed: POST /sessions | Status: 201
+2026-12-11 11:58:47,330 | INFO | AI_Assistant | Incoming request: POST /chat/stream
+2026-12-11 11:58:47,344 | INFO | AI_Assistant | Streaming chat started: 69d3be5d-cbf3-402c-8af1-cb7ec4cb1628
+2026-12-11 11:58:47,345 | INFO | AI_Assistant | Streaming chat started: 69d3be5d-cbf3-402c-8af1-cb7ec4cb1628
+2026-12-11 11:58:47,380 | INFO | AI_Assistant | Request completed: POST /chat/stream | Status: 200
+2026-12-11 11:58:48,210 | INFO | AI_Assistant | Tool calls detected. Round: 1
+2026-12-11 11:58:48,212 | INFO | AI_Assistant | Executing tool: wikipedia_search
+2026-12-11 11:58:49,296 | INFO | AI_Assistant | Tool executed successfully: wikipedia_search
+2026-12-11 11:58:51,611 | INFO | AI_Assistant | Streaming chat completed: 69d3be5d-cbf3-402c-8af1-cb7ec4cb1628
+2026-12-11 11:58:51,619 | INFO | AI_Assistant | Streaming chat completed: 69d3be5d-cbf3-402c-8af1-cb7ec4cb1628
+2026-12-11 11:58:51,636 | INFO | AI_Assistant | Incoming request: GET /sessions
+2026-12-11 11:58:51,649 | INFO | AI_Assistant | Request completed: GET /sessions | Status: 200
+2026-12-11 12:02:17,485 | INFO | AI_Assistant | Shutting down FastAPI application
+2026-12-11 12:02:17,497 | INFO | AI_Assistant | Chat service closed

@@ -38,7 +38,18 @@ class ConversationManager:
             exist_ok=True
         )
 
-        self.conn = sqlite3.connect(db_path)
+        self.conn = sqlite3.connect(
+            db_path,
+            timeout=30
+        )
+
+        # Enable foreign key constraints
+        self.conn.execute("PRAGMA foreign_keys = ON")
+
+        # Improve SQLite concurrency
+        self.conn.execute("PRAGMA journal_mode = WAL")
+
+        self.conn.execute("PRAGMA busy_timeout = 30000")
 
         self.create_tables()
 
@@ -66,12 +77,13 @@ class ConversationManager:
 
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
 
-                session_id TEXT,
+                session_id TEXT NOT NULL,
 
-                message TEXT,
+                message TEXT NOT NULL,
 
                 FOREIGN KEY(session_id)
                 REFERENCES conversations(session_id)
+                ON DELETE CASCADE
             )
         """)
 
@@ -292,24 +304,19 @@ class ConversationManager:
 
     async def summarize_messages(
         self,
+        session_id,
         old_messages,
         llm
     ):
 
         if not old_messages:
-
             return ""
 
-        old_summary = self.get_summary(
-            self.current_session
-        )
+        old_summary = self.get_summary(session_id)
 
         conversation_text = "\n".join(
-
             f"{message.type}: {message.content}"
-
             for message in old_messages
-
         )
 
         prompt = f"""
@@ -341,8 +348,11 @@ class ConversationManager:
 
         summary = response.content
 
+        if not isinstance(summary, str):
+            summary = str(summary)
+
         self.update_summary(
-            self.current_session,
+            session_id,
             summary
         )
 
@@ -357,8 +367,6 @@ class ConversationManager:
         session_id,
         llm
     ):
-
-        self.current_session = session_id
 
         history = self.get_history(session_id)
 
@@ -384,8 +392,6 @@ class ConversationManager:
 
         # Preserve recent conversation turns
         while len(turns) > self.recent_turns:
-
-            candidate = turns[0]
 
             remaining = turns[1:]
 
@@ -414,18 +420,21 @@ class ConversationManager:
 
                 break
 
-            old_messages.extend(
-                turns.pop(0)
-            )
+            # Remove oldest conversation turn
+            candidate = turns.pop(0)
 
+            old_messages.extend(candidate)
+
+            # Summarize removed messages
             summary = await self.summarize_messages(
+                session_id,
                 old_messages,
                 llm
             )
 
             old_messages = []
 
-        # Persist removal of summarized messages
+        # Persist retained conversation history
         retained_messages = [
             message
             for turn in turns
@@ -448,6 +457,8 @@ class ConversationManager:
         session_id,
         messages
     ):
+
+        self.create_session(session_id)
 
         cursor = self.conn.cursor()
 
@@ -485,7 +496,10 @@ class ConversationManager:
 
         cursor.execute("""
             UPDATE conversations
-            SET summary = ''
+
+            SET summary = '',
+                updated_at = CURRENT_TIMESTAMP
+
             WHERE session_id = ?
         """, (session_id,))
 
@@ -497,4 +511,8 @@ class ConversationManager:
 
     def close(self):
 
-        self.conn.close()
+        if self.conn:
+
+            self.conn.close()
+
+            self.conn = None

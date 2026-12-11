@@ -8,9 +8,8 @@ llm = ChatGroq(
     api_key=GROQ_API_KEY,
     temperature=0.2,
 
-    # Provider-level retry
-    max_retries=2,
+    streaming=True,
 
-    # Provider-level timeout (seconds)
+    max_retries=2,
     timeout=30
 )

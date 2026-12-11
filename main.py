@@ -1,238 +1,115 @@
 import asyncio
 
-from app.llm import llm
-from app.memory import ConversationManager
-
-from app.tool_calling import llm_with_tools
-from app.tool_executor import execute_tools
-
+from app.chat_service import chat_service
 from app.error_handler import handle_error
-from app.exceptions import LLMTimeoutError
 from app.logger import logger
 
 
-# Configuration
-SESSION_ID = "user_1"
-LLM_TIMEOUT = 35
-
-memory = ConversationManager()
 
 
-# --------------------------------------------------
-# LLM INVOCATION WITH TIMEOUT
-# --------------------------------------------------
+# ----------------------------------
+# CONFIGURATION
+# ----------------------------------
 
-async def invoke_with_timeout(runnable, messages):
-
-    logger.info("LLM invocation started")
-
-    try:
-        response = await asyncio.wait_for(
-            runnable.ainvoke(messages),
-            timeout=LLM_TIMEOUT
-        )
-
-        logger.info("LLM invocation completed successfully")
-
-        return response
-
-    except asyncio.TimeoutError:
-
-        logger.error("LLM invocation timed out")
-
-        raise LLMTimeoutError(
-            "LLM request exceeded application timeout."
-        )
-
-    except Exception:
-
-        logger.exception("LLM invocation failed")
-        raise
+SESSION_ID = "cli_user"
 
 
-# --------------------------------------------------
-# STREAM FINAL RESPONSE
-# --------------------------------------------------
+# ----------------------------------
+# DISPLAY RESPONSE
+# ----------------------------------
 
-async def stream_response(messages):
+def display_response(response):
 
-    full_response = ""
+    if not response or not response.strip():
 
-    logger.info("Response streaming started")
+        print("\nAI returned an empty response.")
 
-    print("\nAI: ", end="", flush=True)
+        logger.warning("Empty AI response received")
 
-    stream = llm.astream(messages)
+        return
 
-    try:
+    print(f"\nAI: {response}")
 
-        while True:
-
-            try:
-                # Timeout if no new chunk arrives within the limit
-                chunk = await asyncio.wait_for(
-                    stream.__anext__(),
-                    timeout=LLM_TIMEOUT
-                )
-
-            except StopAsyncIteration:
-                break
-
-            content = chunk.content
-
-            if isinstance(content, str) and content:
-
-                print(content, end="", flush=True)
-
-                full_response += content
-
-        print()
-
-        logger.info(
-            "Streaming completed. Characters generated: %d",
-            len(full_response)
-        )
-
-        return full_response
-
-    except asyncio.TimeoutError:
-
-        logger.error("Response streaming timed out")
-
-        print("\nResponse timed out.")
-
-        raise LLMTimeoutError(
-            "LLM streaming timed out."
-        )
-
-    except Exception:
-
-        logger.exception("Response streaming failed")
-
-        print("\nResponse interrupted.")
-
-        raise
-
-    finally:
-
-        # Release the stream generator if it supports aclose()
-        await stream.aclose()
+    logger.info(
+        "Response displayed. Characters: %d",
+        len(response)
+    )
 
 
-# --------------------------------------------------
-# TOOL EXECUTION LOOP
-# --------------------------------------------------
-
-async def process_tool_calls(response, messages):
-
-    while response.tool_calls:
-
-        tool_count = len(response.tool_calls)
-
-        logger.info(
-            "LLM requested %d tool call(s)",
-            tool_count
-        )
-
-        # Save assistant tool-call message
-        memory.add_message(SESSION_ID, response)
-
-        messages.append(response)
-
-        logger.info("Tool execution started")
-
-        tool_messages = await execute_tools(response)
-
-        # Save tool results
-        for tool_message in tool_messages:
-
-            memory.add_message(
-                SESSION_ID,
-                tool_message
-            )
-
-        messages.extend(tool_messages)
-
-        logger.info("Tool execution completed")
-
-        # Ask LLM to process tool results
-        response = await invoke_with_timeout(
-            llm_with_tools,
-            messages
-        )
-
-    return response
-
-
-# --------------------------------------------------
-# MAIN CHAT FUNCTION
-# --------------------------------------------------
+# ----------------------------------
+# CHAT FUNCTION
+# ----------------------------------
 
 async def chat(user_input):
 
-    logger.info("New chat request received")
+    logger.info("New CLI chat request received")
 
     try:
 
-        # 1. Save user message
-        memory.add_user_message(
+        response = await chat_service.chat(
             SESSION_ID,
             user_input
         )
 
-        # 2. Prepare conversation context
-        messages = await memory.prepare_messages(
-            SESSION_ID,
-            llm
-        )
+        display_response(response)
 
-        logger.info("Conversation context prepared")
-
-        # 3. First LLM interaction
-        response = await invoke_with_timeout(
-            llm_with_tools,
-            messages
-        )
-
-        # 4. Execute tools if requested
-        response = await process_tool_calls(
-            response,
-            messages
-        )
-
-        # 5. Generate final streaming response
-        full_response = await stream_response(messages)
-
-        # 6. Persist final AI response
-        if full_response:
-
-            memory.add_ai_message(
-                SESSION_ID,
-                full_response
-            )
-
-            logger.info("AI response saved successfully")
-
-        else:
-
-            logger.warning("LLM returned an empty response")
-
-        logger.info("Chat request completed successfully")
+        return response
 
     except Exception as error:
 
-        logger.exception("Chat request failed")
+        logger.exception("CLI chat request failed")
+
+        print(f"\nError: {handle_error(error)}")
+
+        return None
+
+
+# ----------------------------------
+# CLEAR CONVERSATION
+# ----------------------------------
+
+async def clear_conversation():
+
+    try:
+
+        await chat_service.clear_history(
+            SESSION_ID
+        )
+
+        print("\nConversation cleared.")
+
+        logger.info("CLI conversation cleared")
+
+    except Exception as error:
+
+        logger.exception("Failed to clear conversation")
 
         print(f"\nError: {handle_error(error)}")
 
 
-# --------------------------------------------------
-# APPLICATION ENTRY POINT
-# --------------------------------------------------
+# ----------------------------------
+# INPUT HANDLER
+# ----------------------------------
+
+async def get_user_input():
+
+    return await asyncio.to_thread(
+        input,
+        "\nYou: "
+    )
+
+
+# ----------------------------------
+# MAIN APPLICATION
+# ----------------------------------
 
 async def main():
 
-    logger.info("AI Assistant started")
+    logger.info("Smart AI Assistant CLI started")
+
+    print("\nSmart AI Assistant Started!")
+    print("Type 'exit' to quit.")
+    print("Type 'clear' to reset conversation.")
 
     try:
 
@@ -240,63 +117,62 @@ async def main():
 
             try:
 
-                user_input = await asyncio.to_thread(
-                    input,
-                    "\nYou: "
-                )
+                user_input = await get_user_input()
 
                 user_input = user_input.strip()
 
             except EOFError:
 
                 logger.info("Input stream closed")
+
                 break
 
-            # Exit command
+            except KeyboardInterrupt:
+
+                logger.warning("User interrupted input")
+
+                break
+
+            # Exit application
             if user_input.lower() == "exit":
 
                 logger.info("User requested shutdown")
+
                 break
 
             # Clear conversation
             if user_input.lower() == "clear":
 
-                memory.clear_history(SESSION_ID)
-
-                logger.info("Conversation history cleared")
-
-                print("Conversation cleared.")
+                await clear_conversation()
 
                 continue
 
             # Ignore empty input
             if not user_input:
+
                 continue
 
+            # Process chat
             await chat(user_input)
-
-    except KeyboardInterrupt:
-
-        logger.warning("Application interrupted by user")
 
     except Exception:
 
-        logger.exception("Unexpected application failure")
+        logger.exception(
+            "Unexpected CLI application failure"
+        )
 
         raise
 
     finally:
 
-        logger.info("Closing conversation memory")
+        logger.info("Shutting down CLI application")
 
-        memory.close()
-
-        logger.info("AI Assistant stopped")
+        logger.info("Smart AI Assistant CLI stopped")
 
 
-# --------------------------------------------------
-# RUN APPLICATION
-# --------------------------------------------------
+# ----------------------------------
+# APPLICATION ENTRY POINT
+# ----------------------------------
 
 if __name__ == "__main__":
 
